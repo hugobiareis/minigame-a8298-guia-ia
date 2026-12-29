@@ -19,7 +19,7 @@ if d.tamanho < tam:
     raise Erro(f"o cartao tem {d.tamanho} bytes e a imagem {tam}: nao cabe")
 ini = d.base(0, 1 << 20); d.f.close()
 sha = sha256_de(img)
-if sha != open(img + ".sha256").read().split()[0]:
+if sha != open(img + ".sha256").read().split()[0].lower():
     raise Erro("a imagem nao confere com o sha256")
 cod = "R" + hashlib.sha256(sha.encode() + str(d.tamanho).encode() + ini).hexdigest()[:8]
 if len(sys.argv) == 3:

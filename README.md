@@ -58,9 +58,9 @@ Há outros ganhos:
 | Corrigir jogos de SNES que ignoram o controle | Testado no aparelho |
 | Do primeiro jogo, voltar ao último da lista | Testado no aparelho |
 | Corrigir camadas que somem em jogos de SNES | Só no PC |
-| Restaurar o backup em um cartão | Só no PC |
+| Restaurar o backup em um cartão | Testado no aparelho |
 
-"Testado no aparelho" fala da mudança em si. As ferramentas daqui são versões reescritas: nos três programas do menu e do SNES elas geram arquivos idênticos aos testados; o resto foi conferido em cópias no computador.
+"Testado no aparelho" fala da mudança em si. As ferramentas daqui são versões reescritas: nos três programas do menu e do SNES elas geram arquivos idênticos aos testados; o resto foi conferido em cópias no computador. A exceção é `restaurar.py`: ele gravou um backup em um segundo cartão real, e o aparelho ligou com esse cartão.
 
 ## Outros modelos
 
