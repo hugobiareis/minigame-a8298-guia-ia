@@ -1,0 +1,19 @@
+name: Descoberta ou problema
+description: Uma mudança nova, um erro ou uma correção nas instruções
+title: "[descoberta] "
+body:
+  - type: markdown
+    attributes:
+      value: Este relato é público. Não inclua nomes, caminhos do computador, números de série, firmware ou jogos.
+  - type: input
+    id: modelo
+    attributes: {label: Modelo}
+    validations: {required: true}
+  - type: textarea
+    id: relato
+    attributes: {label: O que você descobriu, description: Para endereços, inclua o SHA-256 do código original}
+    validations: {required: true}
+  - type: textarea
+    id: teste
+    attributes: {label: Como foi testado}
+    validations: {required: true}

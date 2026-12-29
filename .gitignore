@@ -1,0 +1,10 @@
+# só entram textos, scripts e formulários
+*
+!*/
+!*.md
+!*.py
+!*.yml
+!.gitignore
+!LICENSE
+!dispositivos/*.json
+__pycache__/

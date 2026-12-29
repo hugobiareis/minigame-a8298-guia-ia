@@ -1,0 +1,34 @@
+name: Relato de aparelho
+description: Conte o que funcionou ou não em um modelo
+title: "[aparelho] "
+body:
+  - type: markdown
+    attributes:
+      value: Este relato é público. Não inclua nomes, caminhos do computador, números de série, firmware ou jogos.
+  - type: input
+    id: modelo
+    attributes: {label: Modelo, description: Nome no anúncio, na etiqueta e no manual, e tamanho da tela}
+    validations: {required: true}
+  - type: input
+    id: chip
+    attributes: {label: Chip, description: Diga se foi visto na placa ou se é provável}
+  - type: textarea
+    id: identificar
+    attributes: {label: Saída de "sistema.py identificar", render: text}
+    validations: {required: true}
+  - type: dropdown
+    id: nivel
+    attributes:
+      label: Nível
+      options: [Testado no aparelho, Só no PC, Não funciona]
+    validations: {required: true}
+  - type: textarea
+    id: relato
+    attributes: {label: O que foi feito e o que aconteceu}
+    validations: {required: true}
+  - type: dropdown
+    id: restauracao
+    attributes:
+      label: Um backup restaurado ligou o aparelho?
+      options: [Sim, Não, Não testado]
+    validations: {required: true}

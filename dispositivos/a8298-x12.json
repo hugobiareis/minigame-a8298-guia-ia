@@ -1,0 +1,27 @@
+{
+ "id": "a8298-x12",
+ "nome": "A-8298, tela de 5,8 polegadas (manual X12/X7)",
+ "chip": "Allwinner F1C100s/F1C200s (ID 0x1663)",
+ "sistema_operacional": "Melis / ePOS",
+ "nivel": "Testado",
+ "arquivos_de_identidade": [
+  "shell.zgj",
+  "epos.img",
+  "apps/game_nes.axf",
+  "apps/init.axf"
+ ],
+ "sha256_fabrica": {
+  "apps/home.axf": "6caefce1b0235ae64494d52dd7df0f51ea48966f3b4dd1ec69959147fb2c0327",
+  "apps/explorer.axf": "4d1301236fe0ed91224cb4224e76fa88f343069c3401fcd8769bbc1acbc24d01",
+  "apps/game_sfc.axf": "cfb181b240700454ade5b05ab2a32e2735480bfb8c74075e40953be5daf0af4f",
+  "apps/theme.bin": "475cfd9f94280e5720f2d8f7960bbe27f5bacc11f0aca382be81fcdcec459aad",
+  "apps/home0.bmp": "86279d648c92b8188cc0f81ab560186f2e227cac488e72749c8dd89ce699e6b6",
+  "apps/home1.bmp": "86279d648c92b8188cc0f81ab560186f2e227cac488e72749c8dd89ce699e6b6",
+  "apps/home2.bmp": "86279d648c92b8188cc0f81ab560186f2e227cac488e72749c8dd89ce699e6b6",
+  "system/logo/logo.mp4": "de8b0f8deb6c210a9e209ca0db08302a8e3385393e6278eb7ab1f917dace68cc",
+  "shell.zgj": "4384777c38bd0e705f87ef17d8bc2276b3f098e71f74fd66a08f345dab96ec51",
+  "epos.img": "e6f360453086573b862d75a08dd859905226926c8683add694d203479e18abcd",
+  "apps/game_nes.axf": "d750cd1fade112a4409e87c4e4540059f7c84109b15f11374be262f95c807399",
+  "apps/init.axf": "298edd7f0ec0a2555a6e00217731a3d54eea5b917ca267e8149d25aa7d1050da"
+ }
+}
